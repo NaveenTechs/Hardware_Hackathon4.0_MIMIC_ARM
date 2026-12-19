@@ -72,6 +72,6 @@ Servo Motor | Function | Signal Pin
 - Mechanical alignment affects movement accuracy.
 - The current design uses four controlled axes.
 - The system requires a suitable external power supply for the servo motors.
-# ESP32 Source Code
-view ESP32 Code
+## ESP32 Source Code
+[View ESP32 Code](MIMIC_Project.ino)
 
