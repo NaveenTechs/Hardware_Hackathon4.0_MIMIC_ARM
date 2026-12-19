@@ -4,6 +4,13 @@ MIMIC ARM is a 4-DOF leader-follower robotic arm that replicates human hand move
 Many industrial operations require repetitive manual movements, precision handling, and continuous human involvement.
 Existing robotic automation systems can be expensive and difficult to adapt to small-scale industrial applications.
 There is a need for a simple, affordable, and adaptable motion imitation system that can translate human movements into robotic actions.
+# Future Improvements
+- Wireless master-follower communication
+- Improved motion calibration
+- Additional degrees of freedom
+- Force feedback integration
+- Industrial robotic arm integration
+-Advanced motion recording and playback
 # Target Users 
 - Small and medium-scale manufacturing industries
 - Industrial automation developers
