@@ -23,7 +23,7 @@ There is a need for a simple, affordable, and adaptable motion imitation system 
 Upload the firmware.
 - Calibrate the potentiometer and servo positions.
 - Test the leader-follower movement.
-# Overall
+# Wiring
 1. ESP32-C5 to Potentiometers
 
 Component| ESP32-C5 Pin
@@ -59,4 +59,10 @@ Servo Motor | Function | Signal Pin
 - ESP32-C5: USB power.
 - Servo Motors: External regulated 5V supply rated for peak current.
 - Connect ESP32 and servo supply grounds together.
+# Limitations
+- Movement accuracy depends on potentiometer calibration.
+- Servo torque limits the payload capacity.
+- Mechanical alignment affects movement accuracy.
+- The current design uses four controlled axes.
+- The system requires a suitable external power supply for the servo motors.
 
